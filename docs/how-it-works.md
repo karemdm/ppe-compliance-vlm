@@ -73,7 +73,7 @@ embeddings are computed only for pending tracks and for persons whose gallery
 is due for a sample. If two boxes map to the same person in one frame, only the
 first is fed to the temporal rule and the aggregator.
 
-`--no-reid` restores the previous behavior (person id = tracker id).
+With `--no-reid`, the person id is the tracker id.
 
 ## 2. PPE detection
 
@@ -145,7 +145,7 @@ ratio is below the threshold belongs to nobody. A helmet or vest between two
 overlapping workers therefore counts for only one of them.
 
 A body-region prior (hardhat near the top of the person box, vest in the
-torso band) was considered and left as future work: it needs per-class
+torso band) is not implemented: it needs per-class
 geometry and would reject legitimate boxes of people who are crouching or
 partly occluded. Both positive (e.g. `Hardhat`) and negative (e.g.
 `NO-Hardhat`) boxes are associated; for each person and item the result is

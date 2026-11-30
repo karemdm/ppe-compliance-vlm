@@ -12,9 +12,9 @@ It concatenates six real-time stock clips, re-encoded to H.264 (segment times fr
 | 51.8–67.8 s | [Pexels 5423610](https://www.pexels.com/video/5423610/) "A Construction Worker Walking Inside a Building" | [Pexels License](https://www.pexels.com/license/) | One worker with hardhat and X-back hi-vis vest, back view (compliant control). |
 | 67.8–82.8 s | [Pexels 4727768](https://www.pexels.com/video/video-footage-of-hardware-warehouse-4727768/) "Video Footage of Hardware Warehouse" by Luday Leguen (first 15 s) | [Pexels License](https://www.pexels.com/license/) | Lumber warehouse with reach-truck forklifts: a spotter with a hi-vis vest and no hardhat, an operator with neither. |
 
-The author of the 4281405 clip could not be confirmed automatically (the Pexels page blocks scripted access); see its link for the credit.
+The credit for the 4281405 clip is on its Pexels page (see its link).
 
-PPE per worker is a visual estimate made while selecting the clips (with AI assistance), not ground truth.
+PPE per worker in the table is a visual estimate, not ground truth.
 The clips are used only to illustrate the method. Detections produced on them are model outputs, not a judgement about the people shown.
 
 ## Individual clips
