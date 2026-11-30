@@ -346,7 +346,7 @@ ppe-compliance-vlm/
   configs/bytetrack_custom.yaml   # optional tracker config
   configs/botsort_reid.yaml       # optional BoT-SORT with tracker re-ID
   docs/how-it-works.md            # pipeline details and formulas
-  docs/model-and-data-research.md # dated research log (models, datasets, clips)
+  docs/model-and-data-research.md # PPE models, class mapping and fine-tuning datasets
   src/ppe_compliance/
     __init__.py  __main__.py
     config.py         # dataclass defaults and path helpers (stdlib)
