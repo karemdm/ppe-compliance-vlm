@@ -401,9 +401,7 @@ those are not installed.
   lets more of these through.
 - Each PPE box is assigned to the single person it overlaps best, but in very
   crowded scenes the best-overlapping person can still be the wrong one. No
-  body-region prior (hardhat on top, vest on the torso) is used yet.
-- The published `results/` were produced before the single-owner association
-  and may differ when regenerated.
+  body-region prior (hardhat on top, vest on the torso) is used.
 - The Streamlit app processes one video at a time per PPE model (a lock guards the shared
   tracking detector, and the shared VLM reporter runs one description at a time); a second browser session waits for the first.
 - The confirmed state lags the scene by up to `--confirm-seconds`.
@@ -419,7 +417,7 @@ those are not installed.
   id. The color histogram is sensitive to lighting; the Ultralytics
   classification features are generic, not trained for person re-ID. Check
   the `track_ids` of each report and tune `--reid-threshold`.
-- No accuracy evaluation has been done for this project.
+- No accuracy evaluation is provided; the example results are qualitative.
 
 ## Models & credits
 
