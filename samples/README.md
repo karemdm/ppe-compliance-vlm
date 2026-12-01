@@ -3,7 +3,7 @@
 `ppe_demo_input.mp4` (1920x1080, 30 fps, ~83 s, no audio) is a test input for the app.
 It concatenates six real-time stock clips, re-encoded to H.264 (segment times from the frame counts at 30 fps):
 
-| Segment | Source | License | Content (checked on preview frames) |
+| Segment | Source | License | Content |
 |---|---|---|---|
 | 0–20 s | [Pexels 14117667](https://www.pexels.com/video/men-at-the-construction-site-14117667/) "Men at the Construction Site" by CESAR A RAMIREZ VALLEJO TRAPHITHO (first 20 s) | [Pexels License](https://www.pexels.com/license/) | Wide shot of about 20 workers pouring a concrete slab. Most wear hardhats, almost nobody wears a hi-vis vest, one wears a sun hat instead of a hardhat, gloves are mixed. |
 | 20–28 s | [Pexels 8964379](https://www.pexels.com/video/engineers-in-a-construction-site-having-a-conversation-8964379/) "Engineers in a Construction Site Having a Conversation" by Mikael Blomkvist | [Pexels License](https://www.pexels.com/license/) | Two workers at an industrial steel structure. Woman: hardhat and hi-vis vest, no gloves. Man: hardhat and gloves, no vest. |

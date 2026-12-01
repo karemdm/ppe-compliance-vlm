@@ -335,7 +335,7 @@ live in the dataclasses of `src/ppe_compliance/config.py`,
   overlap threshold (e.g. 0.3–0.5) in `DetectorConfig`.
 - **Too many short-lived reports:** raise `--min-appearances`.
 - **Persons turn red on doubtful evidence:** raise `--min-majority` (e.g.
-  0.75–0.8) or `--confirm-seconds`; raising `--ppe-conf` back to 0.25 also
+  0.75–0.8) or `--confirm-seconds`; raising `--ppe-conf` (e.g. to 0.25) also
   removes steady low-confidence false detections, which the temporal rule
   cannot filter.
 - **Small, distant or occluded persons stay gray:** their PPE is detected in
