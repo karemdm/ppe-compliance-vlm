@@ -12,7 +12,7 @@ Person boxes: gray while checking, green when compliant, red with the confirmed 
 
 | Sample | Annotated video | Report | Confirmed violations (persons) |
 |---|---|---|---|
-| [`construction_site.mp4`](../samples/construction_site.mp4) | [`construction_site_annotated.mp4`](construction_site_annotated.mp4) | [`construction_site_report.json`](construction_site_report.json) | 11 persons: 11 × NO-Safety Vest, 3 × NO-Hardhat |
+| [`construction_site.mp4`](../samples/construction_site.mp4) | [`construction_site_annotated.mp4`](construction_site_annotated.mp4) | [`construction_site_report.json`](construction_site_report.json) | 14 persons: 14 × NO-Safety Vest, 4 × NO-Hardhat |
 | [`industrial_structure.mp4`](../samples/industrial_structure.mp4) | [`industrial_structure_annotated.mp4`](industrial_structure_annotated.mp4) | [`industrial_structure_report.json`](industrial_structure_report.json) | 2 persons: 1 × NO-Safety Vest, 1 × NO-Goggles |
 | [`carpenters.mp4`](../samples/carpenters.mp4) | [`carpenters_annotated.mp4`](carpenters_annotated.mp4) | [`carpenters_report.json`](carpenters_report.json) | 3 persons: 3 × NO-Safety Vest |
 | [`warehouse_aisle.mp4`](../samples/warehouse_aisle.mp4) | [`warehouse_aisle_annotated.mp4`](warehouse_aisle_annotated.mp4) | [`warehouse_aisle_report.json`](warehouse_aisle_report.json) | 3 persons: 3 × NO-Safety Vest, 2 × NO-Hardhat, 2 × NO-Goggles |
@@ -27,7 +27,7 @@ waits are shortened, real times are shown and logged). Built with `scripts/make_
 ## Combined run
 
 [`ppe_demo_safetyvision.mp4`](ppe_demo_safetyvision.mp4) and [`report_safetyvision.json`](report_safetyvision.json):
-the six-clip [`ppe_demo_input.mp4`](../samples/ppe_demo_input.mp4) (~83 s), described in the main README. This is a single run over the whole compilation: 16 persons with `NO-Safety Vest`, 5 with `NO-Hardhat`, 3 with `NO-Goggles`. It is not the sum of the per-clip runs above (which gives 18 persons with `NO-Safety Vest`): re-identification runs over the whole video there, and the clip boundaries and tracker ids differ, so the person count differs.
+the six-clip [`ppe_demo_input.mp4`](../samples/ppe_demo_input.mp4) (~83 s), described in the main README. This is a single run over the whole compilation: 19 persons with `NO-Safety Vest`, 5 with `NO-Hardhat`, 4 with `NO-Goggles`. It is not the sum of the per-clip runs above (which gives 21 persons with `NO-Safety Vest`): re-identification runs over the whole video there, and the clip boundaries and tracker ids differ, so the person count differs.
 
 Reproduce one clip:
 

@@ -57,7 +57,7 @@
       "infraction_counts": {
         "NO-Safety Vest": 54
       },
-      "description": "No safety vest present.",
+      "description": "No mask, no gloves.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
@@ -72,7 +72,7 @@
       "infraction_counts": {
         "NO-Safety Vest": 259
       },
-      "description": "Yes, it did.",
+      "description": "Yes, it does.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
@@ -80,14 +80,14 @@
       "track_ids": [
         5
       ],
-      "appearances": 135,
+      "appearances": 134,
       "infractions": [
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Safety Vest": 135
+        "NO-Safety Vest": 134
       },
-      "description": "No safety vest found.",
+      "description": "No mask, no gloves.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     }
   ],

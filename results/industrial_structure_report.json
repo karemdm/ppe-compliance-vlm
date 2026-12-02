@@ -57,7 +57,7 @@
       "infraction_counts": {
         "NO-Safety Vest": 150
       },
-      "description": "Yes, it's double checked that there was no safety vest present on this man during his work shift at hand equipment repair shop near downtown Oklahoma City.  He also had gloves with him as well which are often used for protection against chemicals but would be useless if he were to get hurt while using some",
+      "description": "Yes, it does indicate that he needs to wear his helmet for protection while working at heights..",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
@@ -72,7 +72,7 @@
       "infraction_counts": {
         "NO-Goggles": 150
       },
-      "description": "Yes, it does appear that she has no safety glasses on her face as well.",
+      "description": "Yes, she does need to wear goggles for protection from falling debris when working with machinery like this detector rig..",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     }
   ],
