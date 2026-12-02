@@ -38,27 +38,27 @@
     }
   },
   "reid_summary": {
-    "tracks_assigned": 42,
-    "tracks_reidentified": 10,
-    "persons": 32
+    "tracks_assigned": 39,
+    "tracks_reidentified": 6,
+    "persons": 33
   },
-  "persons_with_infractions": 16,
-  "total_consolidated_infractions": 24,
+  "persons_with_infractions": 19,
+  "total_consolidated_infractions": 28,
   "persons": [
     {
       "person_id": 3,
       "track_ids": [
         3,
-        25
+        28
       ],
-      "appearances": 300,
+      "appearances": 293,
       "infractions": [
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Safety Vest": 300
+        "NO-Safety Vest": 293
       },
-      "description": "No safety vest.",
+      "description": "No Safety vest, no falls.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
@@ -66,14 +66,14 @@
       "track_ids": [
         4
       ],
-      "appearances": 154,
+      "appearances": 155,
       "infractions": [
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Safety Vest": 154
+        "NO-Safety Vest": 155
       },
-      "description": "No safety vest.",
+      "description": "No Safety vest, no falls.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
@@ -81,20 +81,20 @@
       "track_ids": [
         2
       ],
-      "appearances": 444,
+      "appearances": 445,
       "infractions": [
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Safety Vest": 444
+        "NO-Safety Vest": 445
       },
-      "description": "No safety vest detected.",
+      "description": "Yes, it does appear that there was no visible protection on his head at all during this time period but he did have gloves present which would be considered appropriate for work involving chemicals like cyanide to prevent skin irritation from contact with these substances. He also appears quite dirty based upon what looks off about him so",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
       "person_id": 5,
       "track_ids": [
-        5
+        6
       ],
       "appearances": 317,
       "infractions": [
@@ -103,9 +103,9 @@
       ],
       "infraction_counts": {
         "NO-Safety Vest": 317,
-        "NO-Hardhat": 107
+        "NO-Hardhat": 111
       },
-      "description": "No safety vest no hard hat.",
+      "description": "No hard hat no vest.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
@@ -122,56 +122,102 @@
         "NO-Hardhat": 64,
         "NO-Safety Vest": 64
       },
-      "description": "No hard hat nor safety vest present.",
+      "description": "Yes.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
       "person_id": 7,
       "track_ids": [
         8,
-        45
+        43
       ],
-      "appearances": 273,
+      "appearances": 329,
       "infractions": [
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Safety Vest": 273
+        "NO-Safety Vest": 329
       },
-      "description": "No safety vest present.",
+      "description": "No vest, no falls.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
       "person_id": 8,
       "track_ids": [
-        12,
-        22
+        12
       ],
-      "appearances": 188,
+      "appearances": 106,
       "infractions": [
         "NO-Hardhat",
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Hardhat": 108,
-        "NO-Safety Vest": 188
+        "NO-Hardhat": 96,
+        "NO-Safety Vest": 106
       },
-      "description": "No hard hat nor safety vest.",
+      "description": "No hard hat nor any form of protection for eyes/face was present on this scene at that time.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
-      "person_id": 13,
+      "person_id": 10,
       "track_ids": [
-        17
+        14
       ],
-      "appearances": 278,
+      "appearances": 7,
       "infractions": [
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Safety Vest": 278
+        "NO-Safety Vest": 7
       },
-      "description": "No safety vest detected.",
+      "description": "No vest, no falls.",
+      "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
+    },
+    {
+      "person_id": 14,
+      "track_ids": [
+        26
+      ],
+      "appearances": 10,
+      "infractions": [
+        "NO-Hardhat",
+        "NO-Safety Vest"
+      ],
+      "infraction_counts": {
+        "NO-Hardhat": 10,
+        "NO-Safety Vest": 10
+      },
+      "description": "No hard hat no safety vest.",
+      "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
+    },
+    {
+      "person_id": 12,
+      "track_ids": [
+        16
+      ],
+      "appearances": 279,
+      "infractions": [
+        "NO-Safety Vest"
+      ],
+      "infraction_counts": {
+        "NO-Safety Vest": 279
+      },
+      "description": "Yes, it does appear that there was no safe vest present among these workers at this time frame for their protection against falls from heights while working with heavy machinery like dump trucks which are known to have been involved in accidents involving high drop areas due to lack thereof proper personal protective gear being worn by those who",
+      "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
+    },
+    {
+      "person_id": 16,
+      "track_ids": [
+        30
+      ],
+      "appearances": 73,
+      "infractions": [
+        "NO-Safety Vest"
+      ],
+      "infraction_counts": {
+        "NO-Safety Vest": 73
+      },
+      "description": "No vest, no falls.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
@@ -179,36 +225,20 @@
       "track_ids": [
         15
       ],
-      "appearances": 141,
+      "appearances": 113,
       "infractions": [
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Safety Vest": 141
+        "NO-Safety Vest": 113
       },
-      "description": "No safety vest.",
-      "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
-    },
-    {
-      "person_id": 16,
-      "track_ids": [
-        34,
-        47
-      ],
-      "appearances": 189,
-      "infractions": [
-        "NO-Safety Vest"
-      ],
-      "infraction_counts": {
-        "NO-Safety Vest": 189
-      },
-      "description": "Yes.",
+      "description": "Yes, it does appear that there was no visible vest on this person's back at all during their work activity; they were wearing only yellow rubber boots instead for protection against falling objects rather than any form of personal protective gear like what would be expected from someone working with heavy machinery which could potentially cause serious",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
       "person_id": 18,
       "track_ids": [
-        41
+        40
       ],
       "appearances": 144,
       "infractions": [
@@ -217,13 +247,28 @@
       "infraction_counts": {
         "NO-Safety Vest": 144
       },
-      "description": "No safety vest.",
+      "description": "Yes, it does say \"NO\" on that item so they must have fallen off their work area while wearing this gear!?",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
-      "person_id": 23,
+      "person_id": 21,
       "track_ids": [
-        55
+        44
+      ],
+      "appearances": 33,
+      "infractions": [
+        "NO-Safety Vest"
+      ],
+      "infraction_counts": {
+        "NO-Safety Vest": 33
+      },
+      "description": "Yes.",
+      "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
+    },
+    {
+      "person_id": 24,
+      "track_ids": [
+        51
       ],
       "appearances": 149,
       "infractions": [
@@ -232,13 +277,13 @@
       "infraction_counts": {
         "NO-Safety Vest": 149
       },
-      "description": "Yes, it's double checked that there was no safety vest present on this man during his work at construction site inspection station 1024579836.",
+      "description": "Yes, it does indicate that he needs to wear his helmet for protection while working at heights..",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
-      "person_id": 24,
+      "person_id": 25,
       "track_ids": [
-        56
+        52
       ],
       "appearances": 295,
       "infractions": [
@@ -247,15 +292,15 @@
       ],
       "infraction_counts": {
         "NO-Goggles": 295,
-        "NO-Safety Vest": 86
+        "NO-Safety Vest": 88
       },
-      "description": "No safety glasses nor no hard hat were present on this person at that time.",
+      "description": "No goggles nor vest present.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
-      "person_id": 26,
+      "person_id": 27,
       "track_ids": [
-        58
+        55
       ],
       "appearances": 449,
       "infractions": [
@@ -266,43 +311,43 @@
         "NO-Safety Vest": 449,
         "NO-Goggles": 60
       },
-      "description": "No safety vest nor goggles were present on this person captured by surveillance cameras at work site 1025398746.",
+      "description": "Yes.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
-      "person_id": 25,
+      "person_id": 26,
       "track_ids": [
-        59
+        56
       ],
-      "appearances": 335,
+      "appearances": 336,
       "infractions": [
         "NO-Safety Vest",
-        "NO-Hardhat"
+        "NO-Goggles"
       ],
       "infraction_counts": {
-        "NO-Safety Vest": 335,
-        "NO-Hardhat": 116
+        "NO-Safety Vest": 336,
+        "NO-Goggles": 34
       },
-      "description": "No safety vest nor hard hat found.",
+      "description": "No goggles.",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     },
     {
-      "person_id": 27,
+      "person_id": 28,
       "track_ids": [
-        62
+        60
       ],
-      "appearances": 92,
+      "appearances": 94,
       "infractions": [
         "NO-Goggles",
         "NO-Hardhat",
         "NO-Safety Vest"
       ],
       "infraction_counts": {
-        "NO-Goggles": 92,
-        "NO-Hardhat": 75,
-        "NO-Safety Vest": 39
+        "NO-Goggles": 94,
+        "NO-Hardhat": 76,
+        "NO-Safety Vest": 76
       },
-      "description": "No safety glasses no hard hat nor any vest.",
+      "description": "No goggles no hard hat nor any other form of protection for eyes against falling objects etc..",
       "description_source": "HuggingFaceTB/SmolVLM-500M-Instruct"
     }
   ],
